@@ -352,3 +352,9 @@ html, body { overflow-x: clip; }
   .top::before { transition: none; }
   .progress, .hopper, .spark { display: none; }
 }
+
+/* 5254: примеры просьб к ИИ-агентам */
+.tile p.ask { margin: 14px 0 0; padding: 10px 14px; max-width: 34ch; border-radius: 16px 16px 16px 4px; background: color-mix(in srgb, var(--accent) 9%, transparent); font-size: 14.5px; line-height: 1.45; }
+/* 5260: аватарки ботов вместо букв */
+.logo.ava { overflow: hidden; background: var(--tread); }
+.logo.ava img { width: 100%; height: 100%; object-fit: cover; display: block; }
